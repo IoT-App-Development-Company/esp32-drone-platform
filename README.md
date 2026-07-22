@@ -152,19 +152,22 @@ ESP32-Drone/
 
 ## Schematic
 
-![Schematic](./Schematic_ESP32-Drone.jpg)
+<img width="3653" height="2584" alt="Schematic-Drone" src="https://github.com/user-attachments/assets/79337a40-ad13-4bf4-8627-677066e28d8c" />
+
 
 ---
 
 ## PCB Layout
 
-![PCB Layout](./PCB_Top.png)
+<img width="1024" height="1536" alt="pcb" src="https://github.com/user-attachments/assets/36b216c7-e9f8-499a-953f-67ff6f5ea4c7" />
+
 
 ---
 
 ## 3D View
 
-![3D View](./3D_View.jpg)
+<img width="1536" height="1024" alt="drone diagram" src="https://github.com/user-attachments/assets/89e4989e-d5be-418f-aaee-4b4848672165" />
+
 
 ---
 
