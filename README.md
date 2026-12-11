@@ -223,3 +223,7 @@ for complete licensing information.
 Special thanks to the **Espressif Systems** team and the open-source drone community for developing the ESP-Drone platform and providing the foundation for this project.
 
 Contributions, improvements, and pull requests are always welcome.
+Complete case study:
+https://www.adequateinfosoft.com/case-studies/esp32-drone-platform-prototype-development
+
+For any support: https://www.iotappdevelopment.com/
